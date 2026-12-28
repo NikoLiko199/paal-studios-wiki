@@ -1,6 +1,6 @@
 # PAAL Studios - Wiki
 
-Bienvenidos al archivo oficial de PAAL Studios. Acá documentamos el desarrollo, la historia y el universo de nuestros proyectos.
+¡Bienvenidos a la página web de PAAL Studios! Aquí podrán ver todos los proyectos creados por el estudio, junto con su información, requisitos de PC, plataformas en donde se podrán jugar, fichas de personajes ¡y mucho más! Esta página es nuestra carta de presentación, siéntete libre de explorarla.
 
 ## [Lensy's Nights](lensys-nights.md)
 
