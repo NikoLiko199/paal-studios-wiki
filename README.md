@@ -1,6 +1,4 @@
-# paal-studios-wiki
-
-PAAL Studios - Wiki
+# PAAL Studios - Wiki
 
 Bienvenidos al archivo oficial de PAAL Studios. Acá documentamos el desarrollo, la historia y el universo de nuestros proyectos.
 
@@ -8,14 +6,14 @@ Sobre el juego
 
 (Escribí acá de qué trata la historia principal, el estilo visual y agregá el link a Steam cuando esté listo).
 
-Personajes
+## Personajes
 
 
-Lensy
+# Lensy
 
 Lensy es una unicornio antropomórfica. Suele ser algo despreocupada con la vida, pero no cuando se trata de ayudar a sus padres.
 
-Jon
+# Jon
 
 Jon es un chico amable. Solía vivir en el campo con su padre antes de mudarse a la ciudad con su madre luego de su fallecimiento.
 
