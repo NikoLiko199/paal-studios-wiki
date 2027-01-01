@@ -1,4 +1,5 @@
 # PAAL Studios - Wiki
+[Sobre nosotros](sobre-nosotros.html)
 
 <img width="541" height="461" alt="PAAL Studios" src="https://github.com/user-attachments/assets/4dcaf2f0-9e59-4166-b51a-3f271b8a73c7" />
 
